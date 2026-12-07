@@ -1,0 +1,7 @@
+{
+  "package": "rabi-ribi-trainer",
+  "target": "Rabi-Ribi",
+  "version": "v2.5.0",
+  "arch": "x86_64",
+  "salt": "c19858"
+}
